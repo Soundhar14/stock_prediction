@@ -1,0 +1,12 @@
+pandas
+numpy
+yfinance
+scikit-learn
+matplotlib
+torch
+uvicorn
+fastapi
+pydantic
+python-dotenv
+ta
+joblib

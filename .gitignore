@@ -1,0 +1,89 @@
+# ---------------------------------------
+# Python
+# ---------------------------------------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+pip-wheel-metadata/
+*.spec
+
+# Virtual Environments
+.venv/
+venv/
+env/
+ENV/
+*.env
+*.venv
+
+# Bytecode & caches
+.cache/
+.pytest_cache/
+.mypy_cache/
+.hypothesis/
+.pyre/
+
+# ---------------------------------------
+# Project folders to ignore
+# ---------------------------------------
+data/
+datasets/
+raw_data/
+logs/
+checkpoints/
+models/
+saved_models/
+outputs/
+notebooks/
+*.csv
+*.parquet
+*.json
+
+# Large ML files
+*.h5
+*.hdf5
+*.pkl
+*.joblib
+*.ckpt
+*.pt
+*.pth
+*.tflite
+
+# ---------------------------------------
+# Jupyter
+# ---------------------------------------
+.ipynb_checkpoints/
+*.ipynb
+
+# ---------------------------------------
+# IDE / Editor
+# ---------------------------------------
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ---------------------------------------
+# Operating System
+# ---------------------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---------------------------------------
+# Node / React (if used for UI)
+# ---------------------------------------
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# ---------------------------------------
+# Docker
+# ---------------------------------------
+docker-data/
+*.log
